@@ -1,0 +1,699 @@
+/* ==================================
+   BAMBOO FIGHTING 2.0
+   STYLE.CSS
+================================== */
+
+
+/* GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background:linear-gradient(#87CEEB,#d9f0ff);
+
+    font-family:Arial, sans-serif;
+
+    text-align:center;
+
+    overflow-x:hidden;
+
+}
+
+
+
+h1{
+
+    margin:20px;
+
+    color:#222;
+
+}
+
+
+
+/* ================================
+   CHARACTER MENU
+================================ */
+
+
+#menu{
+
+    padding:20px;
+
+}
+
+
+
+.character-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:15px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+.character{
+
+    padding:15px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    border:3px solid #333;
+
+    border-radius:15px;
+
+    background:white;
+
+    transition:.2s;
+
+}
+
+
+
+.character:hover{
+
+    transform:scale(1.1);
+
+    background:#ffe082;
+
+}
+
+
+
+#startBtn{
+
+    margin-top:25px;
+
+    padding:15px 40px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* ================================
+   TOP BAR
+================================ */
+
+
+.topBar{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    padding:15px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+
+
+#bossWarning{
+
+    color:red;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+/* ================================
+   HEALTH BARS
+================================ */
+
+
+.healthContainer{
+
+    display:flex;
+
+    justify-content:space-around;
+
+}
+
+
+
+.healthBox{
+
+    width:40%;
+
+}
+
+
+
+.health{
+
+    height:25px;
+
+    background:#555;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+#playerHealth{
+
+    width:100%;
+
+    height:100%;
+
+    background:limegreen;
+
+    transition:.3s;
+
+}
+
+
+
+#enemyHealth{
+
+    width:100%;
+
+    height:100%;
+
+    background:red;
+
+    transition:.3s;
+
+}
+
+
+
+
+
+/* ================================
+   ARENA
+================================ */
+
+
+#arena{
+
+    position:relative;
+
+    height:450px;
+
+    margin-top:20px;
+
+    background:
+
+    linear-gradient(
+    #6ec6ff 0%,
+    #9be7ff 40%,
+    #4caf50 41%,
+    #388e3c 100%
+    );
+
+    border-top:5px solid black;
+
+    overflow:hidden;
+
+}
+
+
+
+
+
+/* ================================
+   FIGHTERS
+================================ */
+
+
+.fighter{
+
+    position:absolute;
+
+    bottom:30px;
+
+    width:150px;
+
+    height:180px;
+
+    transition:.2s;
+
+}
+
+
+
+.player{
+
+    left:150px;
+
+}
+
+
+
+.enemy{
+
+    right:150px;
+
+}
+
+
+
+
+
+/* SPRITES */
+
+
+#playerSprite,
+#enemySprite{
+
+    width:150px;
+
+    height:150px;
+
+    object-fit:contain;
+
+}
+
+
+
+.player img,
+.enemy img{
+
+    animation:idle .8s infinite alternate;
+
+}
+
+
+
+.enemy img{
+
+    transform:scaleX(-1);
+
+}
+
+
+
+
+
+@keyframes idle{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+
+    to{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+
+
+
+
+/* ================================
+   CONTROLS
+================================ */
+
+
+.controls{
+
+    margin-top:20px;
+
+}
+
+
+
+.controls button{
+
+    padding:15px 25px;
+
+    margin:10px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    border:3px solid #333;
+
+    border-radius:15px;
+
+    transition:.2s;
+
+}
+
+
+
+.controls button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+/* ================================
+   ATTACK ANIMATIONS
+================================ */
+
+
+.attackPunch{
+
+    animation:punch .3s;
+
+}
+
+
+
+@keyframes punch{
+
+    50%{
+
+        transform:translateX(70px);
+
+    }
+
+}
+
+
+
+
+
+.attackKick{
+
+    animation:kick .4s;
+
+}
+
+
+
+@keyframes kick{
+
+    50%{
+
+        transform:translateX(60px) rotate(10deg);
+
+    }
+
+}
+
+
+
+
+
+.powerAttack{
+
+    animation:power .6s;
+
+}
+
+
+
+@keyframes power{
+
+    50%{
+
+        transform:scale(1.3);
+
+        filter:brightness(2);
+
+    }
+
+}
+
+
+
+
+
+.jump{
+
+    animation:jump .5s;
+
+}
+
+
+
+@keyframes jump{
+
+    50%{
+
+        transform:translateY(-100px);
+
+    }
+
+}
+
+
+
+
+
+.damageShake{
+
+    animation:shake .25s;
+
+}
+
+
+
+@keyframes shake{
+
+    25%{
+
+        transform:translateX(-20px);
+
+    }
+
+
+    50%{
+
+        transform:translateX(20px);
+
+    }
+
+
+    75%{
+
+        transform:translateX(-20px);
+
+    }
+
+}
+
+
+
+
+
+.block{
+
+    filter:brightness(.6);
+
+    transform:scale(.9);
+
+}
+
+
+
+
+
+/* ================================
+   EFFECTS
+================================ */
+
+
+.hitFlash{
+
+    animation:flash .2s;
+
+}
+
+
+
+@keyframes flash{
+
+    50%{
+
+        filter:brightness(3);
+
+    }
+
+}
+
+
+
+
+
+.shake{
+
+    animation:screenShake .3s;
+
+}
+
+
+
+@keyframes screenShake{
+
+
+25%{
+
+transform:translateX(-10px);
+
+}
+
+
+50%{
+
+transform:translateX(10px);
+
+}
+
+
+75%{
+
+transform:translateX(-10px);
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================================
+   BOSS
+================================ */
+
+
+.boss{
+
+    filter:drop-shadow(0 0 20px red);
+
+    animation:bossGlow 1s infinite alternate;
+
+}
+
+
+
+@keyframes bossGlow{
+
+
+from{
+
+filter:drop-shadow(0 0 5px red);
+
+}
+
+
+to{
+
+filter:drop-shadow(0 0 25px orange);
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================================
+   VICTORY
+================================ */
+
+
+.victory{
+
+    color:gold;
+
+    font-size:50px;
+
+    animation:victory 1s infinite alternate;
+
+}
+
+
+
+@keyframes victory{
+
+
+from{
+
+transform:scale(1);
+
+}
+
+
+to{
+
+transform:scale(1.2);
+
+}
+
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+
+.character-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+.player{
+
+left:50px;
+
+}
+
+
+.enemy{
+
+right:50px;
+
+}
+
+
+}
