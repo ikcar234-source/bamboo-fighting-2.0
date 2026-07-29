@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bamboo Fighting 2.0</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🥋 BAMBOO FIGHTING 2.0 🥋</h1>
+
+</header>
+
+
+
+<!-- CHARACTER SELECT -->
+
+<section id="menu">
+
+<h2>Choose Your Fighter</h2>
+
+
+<div class="character-grid">
+
+
+<button class="character" data-name="Bamboo Warrior">
+🥋<br>Bamboo Warrior
+</button>
+
+
+<button class="character" data-name="Flame Ninja">
+🔥<br>Flame Ninja
+</button>
+
+
+<button class="character" data-name="Ice Fighter">
+❄️<br>Ice Fighter
+</button>
+
+
+<button class="character" data-name="Thunder Monk">
+⚡<br>Thunder Monk
+</button>
+
+
+<button class="character" data-name="Dragon Master">
+🐉<br>Dragon Master
+</button>
+
+
+<button class="character" data-name="Shadow Assassin">
+🌑<br>Shadow Assassin
+</button>
+
+
+<button class="character" data-name="Water Samurai">
+🌊<br>Water Samurai
+</button>
+
+
+<button class="character" data-name="Wind Fighter">
+🌪️<br>Wind Fighter
+</button>
+
+
+<button class="character" data-name="Rock Titan">
+🪨<br>Rock Titan
+</button>
+
+
+<button class="character" data-name="Sun Warrior">
+☀️<br>Sun Warrior
+</button>
+
+
+</div>
+
+
+<button id="startBtn">
+START FIGHT
+</button>
+
+
+</section>
+
+
+
+
+
+
+<!-- GAME SCREEN -->
+
+<section id="game" style="display:none;">
+
+
+
+<div class="topBar">
+
+
+<div>
+Wins:
+<span id="wins">0</span>
+</div>
+
+
+<div>
+Round:
+<span id="round">1</span>
+</div>
+
+
+<div id="bossWarning"></div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- HEALTH -->
+
+<div class="healthContainer">
+
+
+<div class="healthBox">
+
+
+<h2 id="playerName">
+Player
+</h2>
+
+
+<div class="health">
+
+<div id="playerHealth"></div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="healthBox">
+
+
+<h2 id="enemyName">
+Enemy
+</h2>
+
+
+<div class="health">
+
+<div id="enemyHealth"></div>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- FIGHTING AREA -->
+
+<div id="arena">
+
+
+<div id="player" class="fighter player">
+
+
+<img id="playerSprite" src="" alt="Player Fighter">
+
+
+</div>
+
+
+
+
+
+<div id="enemy" class="fighter enemy">
+
+
+<img id="enemySprite" src="" alt="Enemy Fighter">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ATTACK BUTTONS -->
+
+<div class="controls">
+
+
+<button id="punchBtn">
+👊 Punch
+</button>
+
+
+<button id="kickBtn">
+🦵 Kick
+</button>
+
+
+<button id="specialBtn">
+💥 Special
+</button>
+
+
+<button id="blockBtn">
+🛡️ Block
+</button>
+
+
+</div>
+
+
+
+
+
+
+<h2 id="message">
+Choose an attack!
+</h2>
+
+
+
+
+<button id="playAgain">
+🔄 Play Again
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+<p>
+A/D = Move Left & Right | W = Jump | J = Punch | K = Kick | L = Special
+</p>
+
+</footer>
+
+
+
+<script src="game.js"></script>
+
+
+</body>
+
+</html>
